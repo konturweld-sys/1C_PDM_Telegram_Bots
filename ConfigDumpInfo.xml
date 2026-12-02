@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.6">
+	<ConfigVersions>
+		<Metadata name="Catalog.Пользователи" id="94ebdfaa-b751-46b3-bfed-5d24dae786fc" configVersion="d4339849e4e1d67ed8ce1381ab8cfbfadf192705">
+			<Metadata name="Catalog.Пользователи.Attribute.ИдентификаторПользователяИБ" id="782afc2c-4348-4aa4-94ab-eaa5741b6594"/>
+		</Metadata>
+		<Metadata name="Catalog.УБТ_БотыTelegram" id="a83eedd1-6d3d-4523-b652-b0820dd722da" configVersion="f488e2589157e1794378f8b55658f6c2a05bbfc3">
+			<Metadata name="Catalog.УБТ_БотыTelegram.Attribute.ИдентификаторРегламентногоЗадания" id="144ef124-1d2b-451d-8fc2-c6841bd365f3"/>
+			<Metadata name="Catalog.УБТ_БотыTelegram.Attribute.ВариантВзаимодействия" id="3bd1dc67-5600-438f-9a0c-32831976dc7e"/>
+			<Metadata name="Catalog.УБТ_БотыTelegram.Attribute.ПользовательРегламентногоЗадания" id="8c0c1824-2536-4900-8354-099e2e209719"/>
+			<Metadata name="Catalog.УБТ_БотыTelegram.Attribute.АдресВебхука" id="a797c342-b27c-404c-b918-ca2e6d43a4fb"/>
+			<Metadata name="Catalog.УБТ_БотыTelegram.Attribute.СекретВебхука" id="b49c1b08-94d6-4eb0-9833-a0928b219c1f"/>
+		</Metadata>
+		<Metadata name="Catalog.УБТ_БотыTelegram.Form.ФормаСписка" id="469585f5-73ba-4cbc-8b03-98e6121d2220" configVersion="9a9766220d056232ea81cc862092902efb553255"/>
+		<Metadata name="Catalog.УБТ_БотыTelegram.Form.ФормаСписка.Form" id="469585f5-73ba-4cbc-8b03-98e6121d2220.0" configVersion="c34ecab01e007f6854cda2795fcd8b99fd42055c"/>
+		<Metadata name="Catalog.УБТ_БотыTelegram.Form.ФормаЭлемента" id="18dcfe6a-2b6e-4158-88a2-8d048ab4b9df" configVersion="e3b53df652fbe3af5db3ed4081fd800b51d7ffbc"/>
+		<Metadata name="Catalog.УБТ_БотыTelegram.Form.ФормаЭлемента.Form" id="18dcfe6a-2b6e-4158-88a2-8d048ab4b9df.0" configVersion="d7a3ee5247a9a0c58b73e99dd75b6910f9e7648e"/>
+		<Metadata name="Catalog.УБТ_БотыTelegram.ManagerModule" id="a83eedd1-6d3d-4523-b652-b0820dd722da.3" configVersion="0561bc7a0b357e0d689dfc21ac0816dceb866090"/>
+		<Metadata name="Catalog.УБТ_БотыTelegram.ObjectModule" id="a83eedd1-6d3d-4523-b652-b0820dd722da.0" configVersion="79eb51dd7bbcc80f5454819d128dc89ac738ec62"/>
+		<Metadata name="Catalog.УБТ_ВариантыОтчетов" id="b2d10000-0000-4000-8000-00000000021b" configVersion="281a26010da1f8dbf0186f190c051168697700ce">
+			<Metadata name="Catalog.УБТ_ВариантыОтчетов.Attribute.ИмяОтчета" id="b2d10000-0000-4000-8000-000000000226"/>
+			<Metadata name="Catalog.УБТ_ВариантыОтчетов.Attribute.Описание" id="b2d10000-0000-4000-8000-000000000227"/>
+			<Metadata name="Catalog.УБТ_ВариантыОтчетов.Attribute.НастройкиФормирования" id="b2d10000-0000-4000-8000-000000000228"/>
+			<Metadata name="Catalog.УБТ_ВариантыОтчетов.Attribute.ФорматПоУмолчанию" id="b2d10000-0000-4000-8000-000000000229"/>
+			<Metadata name="Catalog.УБТ_ВариантыОтчетов.Attribute.Используется" id="b2d10000-0000-4000-8000-00000000022a"/>
+		</Metadata>
+		<Metadata name="Catalog.УБТ_ВариантыОтчетов.ManagerModule" id="b2d10000-0000-4000-8000-00000000021b.3" configVersion="62807790b3e41bae695cb7431ffb223cee5ab180"/>
+		<Metadata name="Catalog.УБТ_ВариантыОтчетов.ObjectModule" id="b2d10000-0000-4000-8000-00000000021b.0" configVersion="fd4da66ee3cc1ca3d9d18768658bdae289a4ba04"/>
+		<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами" id="96041617-ce69-47d1-b45a-68b1032baaba" configVersion="008e3ddfc3ce3eb8a868aa8f822a4d29c61ea999">
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.Attribute.Дата" id="0576a12f-59db-49e5-b2ac-39e021d56ffa"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.Attribute.ИдентификаторЧата" id="057835ae-82f3-4555-860a-1727927bdcb4"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.Attribute.ТипЧата" id="22c5eba3-b492-49b8-86f2-76ba98860991"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.TabularSection.ПереданныеСообщения.Attribute.ИдентификаторСообщения" id="291b195f-d18b-42d7-9bf3-ed74880ad01f"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.TabularSection.Этапы.Attribute.Завершено" id="4d1d11f8-e0c0-43ba-a4fe-60eb7d9c1aa3"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.TabularSection.Этапы.Attribute.УникальныйИдентификатор" id="53da3fc8-ff5e-4ef4-8549-f9f0dfacf598"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.Attribute.Бот" id="87ff3c53-ed1c-4753-8724-ade1e9da7bad"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.Attribute.ЗапрошенныйСценарий" id="94dac07c-9004-4f3f-9b54-428351480442"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.Attribute.Чат" id="9f626872-57f5-4234-884c-562c443c25a6"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.TabularSection.Этапы" id="a4d2c40a-6797-4320-ad9f-7938ad070ebe"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.TabularSection.ПереданныеСообщения" id="c578ac0f-bd51-4d90-b545-c84d74efdf0e"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.Attribute.Сценарий" id="d5a84c78-651b-47ff-8fef-b0dcfa80f3e4"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.TabularSection.Этапы.Attribute.НаименованиеЭтапа" id="f8cb87b2-de3a-4080-8f02-50ea50152d4a"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.Attribute.ХранилищеЗначений" id="f8e00606-c00d-48ec-8728-5ba14262f0a9"/>
+			<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.Attribute.Завершено" id="f9859e03-a499-4cf9-96f4-151c6f09621f"/>
+		</Metadata>
+		<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.ManagerModule" id="96041617-ce69-47d1-b45a-68b1032baaba.3" configVersion="87478568e0110512f6560dd6e8596d0886c14651"/>
+		<Metadata name="Catalog.УБТ_ОбщенияБотовTelegramСЧатами.ObjectModule" id="96041617-ce69-47d1-b45a-68b1032baaba.0" configVersion="da090202a5120e3c793b589a9f429293bc7cc9f1"/>
+		<Metadata name="Catalog.УБТ_СценарииБотовTelegram" id="3d45dbd5-cbd3-408a-901c-ba25bf8dea36" configVersion="47dbaf7d3bc62ed58d436c016a159f5930971765">
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.Attribute.ПроизвольныйКод" id="0575f132-7bdd-44f9-9d88-9a36135a6212"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.Чаты" id="2298ab5c-077e-441f-a2a0-69c1b48ff088"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.Отчеты.Attribute.УникальныйИдентификатор" id="22bfea43-b399-4a0b-9768-332049eadfd3"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.РасширенияОтчетов" id="2bb9ce13-21ca-4612-81a5-8b759289acfe"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.Этапы.Attribute.УникальныйИдентификатор" id="428035c0-0887-4064-96d7-bf7895c35c58"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.Этапы" id="4abf050b-367a-41e5-ad3c-b5462456ddea"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.РасширенияОтчетов.Attribute.Расширение" id="4f508e7e-398c-458b-86c1-b8c8ae86285a"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.Attribute.ИдентификаторРегламентногоЗадания" id="5c738ec3-0f1b-4818-933b-fe0f79c464f7"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.КнопкиКлавиатуры.Attribute.ЗапросНомераТелефона" id="5eb765fe-42d0-49c3-aa4c-a868d32e5cbb"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.Attribute.ИспользоватьРегламентноеЗадание" id="783895a6-1638-4a13-b185-a4feedd8c9f8"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.Attribute.ИндивидуальноеИсполнениеСценария" id="87836388-3681-407b-887a-6dc460b4480a"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.РасширенияОтчетов.Attribute.УникальныйИдентификатор" id="8b453b69-5c03-4bb9-befe-14f26fe7055b"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.КнопкиКлавиатуры.Attribute.Наименование" id="917d6adf-2ee3-45b7-87e7-6c51d033925f"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.Attribute.ТребуетсяАвторизация" id="9ad4935a-40c2-4437-9b07-4fe98660113f"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.Attribute.ТипСценария" id="a8ae13e4-df62-43bc-96d8-4edb911c276c"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.Этапы.Attribute.НаименованиеЭтапа" id="bff8ed2d-424c-4fc3-ae8f-fae8bfb24b97"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.Attribute.ПользовательРегламентногоЗадания" id="cedafc74-0ef0-4aef-a5ff-1908fd726157"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.Отчеты.Attribute.Отчет" id="d3c44ed2-3b8a-49de-ba68-021c037d8faa"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.Отчеты" id="da15dcb7-b5c1-49b4-9f04-3a2395ee3f3e"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.Attribute.Бот" id="e733bf5d-5192-4074-b176-671e21846078"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.КнопкиКлавиатуры" id="ea73cfe5-0a93-467a-b651-a3a6276b48d5"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.Этапы.Attribute.ПроизвольныйКод" id="ee86358e-cedd-4500-a4ca-7bd5848bcd85"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.Чаты.Attribute.Чат" id="f1d67962-82cd-4b34-958d-a54ec5cf5b9d"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.Attribute.Версия" id="f5fe76d8-c7e2-4709-8621-8c1ea0643855"/>
+			<Metadata name="Catalog.УБТ_СценарииБотовTelegram.TabularSection.КнопкиКлавиатуры.Attribute.УникальныйИдентификатор" id="f7e60293-7dd5-4863-88b5-59a2f81942b2"/>
+		</Metadata>
+		<Metadata name="Catalog.УБТ_СценарииБотовTelegram.Form.ФормаСписка" id="b8e0a4dd-407d-4b22-8b85-d0531a7c4a28" configVersion="d2fcd33db35b275933e01ae55304a71e7e9f5ae0"/>
+		<Metadata name="Catalog.УБТ_СценарииБотовTelegram.Form.ФормаСписка.Form" id="b8e0a4dd-407d-4b22-8b85-d0531a7c4a28.0" configVersion="f603a410c4cb18759ce45f4327b34fcb6e075e34"/>
+		<Metadata name="Catalog.УБТ_СценарииБотовTelegram.Form.ФормаЭлемента" id="9aa08a9a-786e-4c37-bbab-4257b0f632af" configVersion="0e043a0398031afb8ce5e67c35e8550cc6428ecf"/>
+		<Metadata name="Catalog.УБТ_СценарииБотовTelegram.Form.ФормаЭлемента.Form" id="9aa08a9a-786e-4c37-bbab-4257b0f632af.0" configVersion="20e0a5442f2d3e80d42196237cd0002316054df5"/>
+		<Metadata name="Catalog.УБТ_СценарииБотовTelegram.ManagerModule" id="3d45dbd5-cbd3-408a-901c-ba25bf8dea36.3" configVersion="5f2010eb46384112176c415ea4b9789bdcf20c16"/>
+		<Metadata name="Catalog.УБТ_СценарииБотовTelegram.ObjectModule" id="3d45dbd5-cbd3-408a-901c-ba25bf8dea36.0" configVersion="2c5ba829c119d8c4e7e1d2b8bc39e318d8ff49de"/>
+		<Metadata name="Catalog.УБТ_ЧатыTelegram" id="4cfa7bb2-6d16-4b33-a9e7-4ae8bd196fe2" configVersion="706df7d015aebd6d465de8b7c12ed3b649a6b221">
+			<Metadata name="Catalog.УБТ_ЧатыTelegram.Attribute.НомерТелефона" id="89d37e37-9b73-45a8-be1b-26f7a729a782"/>
+			<Metadata name="Catalog.УБТ_ЧатыTelegram.Attribute.ТипЧата" id="9e3ddccd-d5c5-45cf-9f12-26001b69d717"/>
+			<Metadata name="Catalog.УБТ_ЧатыTelegram.Attribute.ИмяКонтакта" id="d4b1d204-1ab1-457a-9027-02ada415959b"/>
+		</Metadata>
+		<Metadata name="Catalog.УБТ_ЧатыTelegram.Form.ФормаВыбора" id="80fdf3d3-4137-47ac-ade6-19d669772cc5" configVersion="50cd93b74caf8c37b0d72d426e10efc71638246c"/>
+		<Metadata name="Catalog.УБТ_ЧатыTelegram.Form.ФормаВыбора.Form" id="80fdf3d3-4137-47ac-ade6-19d669772cc5.0" configVersion="70644021cf76865490098c877dd975e4c2a13515"/>
+		<Metadata name="Catalog.УБТ_ЧатыTelegram.Form.ФормаСписка" id="b14a84ef-c34c-46ee-8093-9a3d85e621e0" configVersion="7efe1753cb0317a4c66e3756511ae82cbefc3062"/>
+		<Metadata name="Catalog.УБТ_ЧатыTelegram.Form.ФормаСписка.Form" id="b14a84ef-c34c-46ee-8093-9a3d85e621e0.0" configVersion="ef652b2239250f69eb86fcd7cdbe82f267017df9"/>
+		<Metadata name="Catalog.УБТ_ЧатыTelegram.Form.ФормаЭлемента" id="f9d6c11a-dba0-483a-8cd4-1082458defdc" configVersion="894fa0b9d6b6e2bf937789229c08cb85836ae311"/>
+		<Metadata name="Catalog.УБТ_ЧатыTelegram.Form.ФормаЭлемента.Form" id="f9d6c11a-dba0-483a-8cd4-1082458defdc.0" configVersion="e475010415ab34c0752c000eb7655248d681ef2a"/>
+		<Metadata name="Catalog.УБТ_ЧатыTelegram.ManagerModule" id="4cfa7bb2-6d16-4b33-a9e7-4ae8bd196fe2.3" configVersion="326b5af78db8e9dd8967837170eed88440cfdb75"/>
+		<Metadata name="CommonModule.УБТ_ЗащищенноеХранилище" id="a17b0000-0000-4000-8000-0000000000c7" configVersion="d7f205575e29b1817c8c9b4882c5d6c35646f652"/>
+		<Metadata name="CommonModule.УБТ_ЗащищенноеХранилище.Module" id="a17b0000-0000-4000-8000-0000000000c7.0" configVersion="84de7a3aa4e794e37139b520e5928f0afa890d82"/>
+		<Metadata name="CommonModule.УБТ_КонсольКодаВызовСервера" id="332bac6b-f1c5-4aa8-8a94-08620f24b117" configVersion="95b1ee78f64cdae5fb23be8c382f3588ada11634"/>
+		<Metadata name="CommonModule.УБТ_КонсольКодаВызовСервера.Module" id="332bac6b-f1c5-4aa8-8a94-08620f24b117.0" configVersion="bfcc012f003ef30a5f705355bafa762ca0553ab3"/>
+		<Metadata name="CommonModule.УБТ_КонсольКодаКлиент" id="bb09b479-1a68-4167-9abe-571d1d125782" configVersion="d29d4f67e92f070fc76389478b09f5eb31bc343c"/>
+		<Metadata name="CommonModule.УБТ_КонсольКодаКлиент.Module" id="bb09b479-1a68-4167-9abe-571d1d125782.0" configVersion="26aa73c5fb397854d7d2aa82944406d60a2c4183"/>
+		<Metadata name="CommonModule.УБТ_ОбщиеФункцииКлиентСервер" id="a17b0000-0000-4000-8000-0000000000c5" configVersion="83bf226a0692f587532b98aab8019a54eada4aac"/>
+		<Metadata name="CommonModule.УБТ_ОбщиеФункцииКлиентСервер.Module" id="a17b0000-0000-4000-8000-0000000000c5.0" configVersion="cbc2440dea14c3c9bfbc672fa6db6ae0873ae29c"/>
+		<Metadata name="CommonModule.УБТ_Отчеты" id="a17b0000-0000-4000-8000-0000000000c9" configVersion="0e081679e2a3baf59a54da67861e77ee22decb90"/>
+		<Metadata name="CommonModule.УБТ_Отчеты.Module" id="a17b0000-0000-4000-8000-0000000000c9.0" configVersion="78758c0d19bf0d4b86cfda445e9eaa3d9bfcd6e0"/>
+		<Metadata name="CommonModule.УБТ_Права" id="a17b0000-0000-4000-8000-0000000000c8" configVersion="af56b6ba05b4680cdca5692e7aa928a78cdf1c58"/>
+		<Metadata name="CommonModule.УБТ_Права.Module" id="a17b0000-0000-4000-8000-0000000000c8.0" configVersion="7ae8e8c90f69cc8082ce6468c1616b333723e899"/>
+		<Metadata name="CommonModule.УБТ_РаботаСJSON" id="0bf532a8-36c5-4fe6-b85c-118f636d6245" configVersion="c2b906185253fc610190ce5572ca5e5c04a2c8fa"/>
+		<Metadata name="CommonModule.УБТ_РаботаСJSON.Module" id="0bf532a8-36c5-4fe6-b85c-118f636d6245.0" configVersion="ad72c51fe96af3cf20ee6c95d417ffe93e5d00ea"/>
+		<Metadata name="CommonModule.УБТ_РаботаСБотамиTelegram" id="05f7553f-fc9d-4478-9670-0b2b476b22d2" configVersion="bc9d4f2bddc19f895e6273ae3b68f68125df0c7e"/>
+		<Metadata name="CommonModule.УБТ_РаботаСБотамиTelegram.Module" id="05f7553f-fc9d-4478-9670-0b2b476b22d2.0" configVersion="ab4f0495c1a0b60a0d66fa975fdd925befdd5499"/>
+		<Metadata name="CommonModule.УБТ_РаботаСБотамиTelegramВызовСервера" id="e4ba669f-8ed7-4274-af33-d4f7c73b3bed" configVersion="e4ff4230397b3fb41fc0af4cb003959a4fddb86e"/>
+		<Metadata name="CommonModule.УБТ_РаботаСБотамиTelegramВызовСервера.Module" id="e4ba669f-8ed7-4274-af33-d4f7c73b3bed.0" configVersion="76cbf95e01948bbfcac11d649c88c0f9a035b1ee"/>
+		<Metadata name="CommonModule.УБТ_РегламентныеЗадания" id="a17b0000-0000-4000-8000-0000000000ca" configVersion="a9d8de1102e96f3f1825f22e9025152fad75c4f7"/>
+		<Metadata name="CommonModule.УБТ_РегламентныеЗадания.Module" id="a17b0000-0000-4000-8000-0000000000ca.0" configVersion="f6995dff99d2fe5dc904c87842b0f6387c98e1a7"/>
+		<Metadata name="CommonModule.УБТ_УправлениеБотамиTelegramСлужебныйВызовСервера" id="bc000084-d58a-4109-b63e-8520d408c95c" configVersion="181513b7e2252f8ba9474c70703c4e5537221702"/>
+		<Metadata name="CommonModule.УБТ_УправлениеБотамиTelegramСлужебныйВызовСервера.Module" id="bc000084-d58a-4109-b63e-8520d408c95c.0" configVersion="e0fa03427505e09977b91f36d66ebe9c9a0d3bc2"/>
+		<Metadata name="CommonModule.УБТ_УправлениеБотамиTelegramСлужебныйКлиент" id="0efb3b93-5d95-40f9-b61d-7e8ea407c0fb" configVersion="f8752ee72763ba0d5b7c5264e15e58d95141857a"/>
+		<Metadata name="CommonModule.УБТ_УправлениеБотамиTelegramСлужебныйКлиент.Module" id="0efb3b93-5d95-40f9-b61d-7e8ea407c0fb.0" configVersion="8e4fd652464de65652216d78022916754a71306a"/>
+		<Metadata name="CommonPicture.УБТ_Telegram" id="66135c06-83f7-4848-99f9-0ea0d6229c84" configVersion="696ad192fa9f561bb463425c05f30421f063c828"/>
+		<Metadata name="CommonPicture.УБТ_Telegram.Picture" id="66135c06-83f7-4848-99f9-0ea0d6229c84.0" configVersion="7b5c8d97a6d7fd7394ac6b892dce5a3b3e180f6f"/>
+		<Metadata name="CommonPicture.УБТ_Telegram16" id="f4702973-2ce3-47d1-8e6d-5cf8fbb58a35" configVersion="cd6ca789c4a450bccbca266d5f9e66e3170e5ebc"/>
+		<Metadata name="CommonPicture.УБТ_Telegram16.Picture" id="f4702973-2ce3-47d1-8e6d-5cf8fbb58a35.0" configVersion="12fba2cc1d00226d8b96266461fa1a3ffa6f8aa4"/>
+		<Metadata name="CommonPicture.УБТ_Авторизация" id="dbc59df8-dd69-4a86-a4a3-5a57879a03c3" configVersion="fb4b08b9e83a91c8e95635df7bae6e2933b38a4f"/>
+		<Metadata name="CommonPicture.УБТ_Авторизация.Picture" id="dbc59df8-dd69-4a86-a4a3-5a57879a03c3.0" configVersion="a2b767f3ddb5b2b92880b015678421c0b2626781"/>
+		<Metadata name="CommonPicture.УБТ_Вебхук" id="f65bfd4d-2c33-44ca-8e79-e737ec5732f3" configVersion="b42fab6f67aa64df72f84afe2964963e8506c9d7"/>
+		<Metadata name="CommonPicture.УБТ_Вебхук.Picture" id="f65bfd4d-2c33-44ca-8e79-e737ec5732f3.0" configVersion="632158b32533f54f05f9ba4ecccaa606b19dd220"/>
+		<Metadata name="CommonPicture.УБТ_Загрузить" id="d3dc5d0b-af09-4d99-8842-c88a86124f49" configVersion="f8a98a7fe59725b5a17ca2d556cbbf0770699f6c"/>
+		<Metadata name="CommonPicture.УБТ_Загрузить.Picture" id="d3dc5d0b-af09-4d99-8842-c88a86124f49.0" configVersion="b1cf804c2c3b655bd76666e6bb7bdbb9d8e945ba"/>
+		<Metadata name="CommonPicture.УБТ_Информация" id="13e6a452-1f84-46ec-8f33-261632dea968" configVersion="e4bff41c1d22ee3f20635665d5da1cb0c3986b90"/>
+		<Metadata name="CommonPicture.УБТ_Информация.Picture" id="13e6a452-1f84-46ec-8f33-261632dea968.0" configVersion="f84a451410a900ecb55d11b650df6e57cc129d0f"/>
+		<Metadata name="CommonPicture.УБТ_Клавиатура" id="405c773c-12a0-448b-b77d-2bbc75dbd398" configVersion="0ae9228967a41e289c4b2f3272ec3d60807fc269"/>
+		<Metadata name="CommonPicture.УБТ_Клавиатура.Picture" id="405c773c-12a0-448b-b77d-2bbc75dbd398.0" configVersion="085e60b63296d81ce2b1e35951db92cf926c83af"/>
+		<Metadata name="CommonPicture.УБТ_Команды" id="8eeffe12-469c-4fa2-9e0d-0596dc03d3a8" configVersion="ea0f7c80622ce1b0e1ad2bc8596bca65e9e80b00"/>
+		<Metadata name="CommonPicture.УБТ_Команды.Picture" id="8eeffe12-469c-4fa2-9e0d-0596dc03d3a8.0" configVersion="6c1b533af0d1718f8cd49a7aca6eedecc2741ad5"/>
+		<Metadata name="CommonPicture.УБТ_КонтактнаяИнформация" id="1ba338c4-10c7-409a-a48d-31269dab4801" configVersion="0d1723a24ab1c1cd5ec14a5b3bb296a97e74288b"/>
+		<Metadata name="CommonPicture.УБТ_КонтактнаяИнформация.Picture" id="1ba338c4-10c7-409a-a48d-31269dab4801.0" configVersion="596f3fbc20f4b4e6d8b7b1ca3c25759a6e050680"/>
+		<Metadata name="CommonPicture.УБТ_Копирование" id="a3a3d352-943e-44dc-9504-770e599a1b4e" configVersion="b3e442c810b02dd863b4dfb910b51a43231c1727"/>
+		<Metadata name="CommonPicture.УБТ_Копирование.Picture" id="a3a3d352-943e-44dc-9504-770e599a1b4e.0" configVersion="122a023df873a2ba9017c5bbec6d450ef0e53410"/>
+		<Metadata name="CommonPicture.УБТ_Настройки" id="c585d137-c6a4-4490-8849-d0fe476c572a" configVersion="e20d4ab8e269802978d0915f3d0600d55ba26fa4"/>
+		<Metadata name="CommonPicture.УБТ_Настройки.Picture" id="c585d137-c6a4-4490-8849-d0fe476c572a.0" configVersion="3eb47d68863dcc5218c7e1126c387313f405ca26"/>
+		<Metadata name="CommonPicture.УБТ_ОтключитьВебхук" id="f3fc2058-a3d4-4b9d-a0bf-cea7c5efecf0" configVersion="da198bd394c43e0f57ebbb1bf450112d984445c4"/>
+		<Metadata name="CommonPicture.УБТ_ОтключитьВебхук.Picture" id="f3fc2058-a3d4-4b9d-a0bf-cea7c5efecf0.0" configVersion="67ebf5ca0f66593eceeead11550a688e31f3d817"/>
+		<Metadata name="CommonPicture.УБТ_ПрограммныйКод" id="a820fcb3-df0c-4c56-88ca-cfc84ddc4875" configVersion="ff77b52a178c778d62332401a63bb47ddfd534f8"/>
+		<Metadata name="CommonPicture.УБТ_ПрограммныйКод.Picture" id="a820fcb3-df0c-4c56-88ca-cfc84ddc4875.0" configVersion="f4e4444eb605bf41ddc6fc9b773269d03a175070"/>
+		<Metadata name="CommonPicture.УБТ_РегламентноеЗадание" id="9e817e78-3722-48e8-adb3-4b908e5e88cc" configVersion="461f8062a887969712429a8622fc4f1e8a0bfae3"/>
+		<Metadata name="CommonPicture.УБТ_РегламентноеЗадание.Picture" id="9e817e78-3722-48e8-adb3-4b908e5e88cc.0" configVersion="638671cea8ea21f99419a3e0e21484c19cab3914"/>
+		<Metadata name="CommonPicture.УБТ_Сохранить" id="94608101-8364-4591-9b21-f51bd1909f3a" configVersion="b8ff806fae854286312b0fed071a3a3c32b46d63"/>
+		<Metadata name="CommonPicture.УБТ_Сохранить.Picture" id="94608101-8364-4591-9b21-f51bd1909f3a.0" configVersion="8297ab349a43e0b1c1fbd33d183feadce5899f14"/>
+		<Metadata name="CommonPicture.УБТ_Сценарий" id="6ff913dc-a51a-418f-8bd3-3b225ae0599a" configVersion="11f8fb77c339cd6db8a58609b18d0b4d299ab7eb"/>
+		<Metadata name="CommonPicture.УБТ_Сценарий.Picture" id="6ff913dc-a51a-418f-8bd3-3b225ae0599a.0" configVersion="51eed203fa59dd031fa9fa0b0cf8f9617115afd2"/>
+		<Metadata name="CommonPicture.УБТ_УдалитьКоманды" id="e541a286-4d9e-4c4c-9e76-733ae567bb05" configVersion="c8b0c5e2158da18b1ab1729acffcf4f381a220d5"/>
+		<Metadata name="CommonPicture.УБТ_УдалитьКоманды.Picture" id="e541a286-4d9e-4c4c-9e76-733ae567bb05.0" configVersion="6b1418558fa82bc88c7480061fbfa588a97fcb97"/>
+		<Metadata name="CommonPicture.УБТ_УстановитьКоманды" id="44f9d0a4-ada9-4cad-8fdf-02afbee0f3a8" configVersion="84d67f2bed440476c46b582c185a85150b9eb741"/>
+		<Metadata name="CommonPicture.УБТ_УстановитьКоманды.Picture" id="44f9d0a4-ada9-4cad-8fdf-02afbee0f3a8.0" configVersion="cfebc7abe3ee756478ad288a547004bfdb972ba6"/>
+		<Metadata name="CommonTemplate.УБТ_ИсходникиКонсолиКода" id="e6f773f8-6c63-408d-94d7-45570ead7939" configVersion="ae19d519e87a1dece0c796cfa378310acfb39dda"/>
+		<Metadata name="CommonTemplate.УБТ_ИсходникиКонсолиКода.Template" id="e6f773f8-6c63-408d-94d7-45570ead7939.0" configVersion="d702287e8ade485617b7dae9c49d7e524b824c93"/>
+		<Metadata name="Configuration.УправлениеБотамиTelegram" id="e41737eb-c8cc-43aa-b5d6-a8fcb85d4700" configVersion="9d2da98b63bd812ce808ab944033edad483b0a0a"/>
+		<Metadata name="Configuration.УправлениеБотамиTelegram.ExternalConnectionModule" id="d5979bbd-3be4-499b-8168-ea80b246d1ea.5" configVersion="c586108e04fed6512201e59f060d23f01c6d27ed"/>
+		<Metadata name="Configuration.УправлениеБотамиTelegram.ManagedApplicationModule" id="d5979bbd-3be4-499b-8168-ea80b246d1ea.6" configVersion="12e2004ee540063fafd32320d33c681b02cb48c0"/>
+		<Metadata name="Configuration.УправлениеБотамиTelegram.SessionModule" id="d5979bbd-3be4-499b-8168-ea80b246d1ea.7" configVersion="74e03f96941fdcf50961f9fb5e269585ee2c1497"/>
+		<Metadata name="Enum.УБТ_ВариантыВзаимодействияСБотамиTelegram" id="1de123d5-1026-4332-9c46-6112300c7dff" configVersion="37e01fe53b814312b92aa939ff9c7007a1a35d1a">
+			<Metadata name="Enum.УБТ_ВариантыВзаимодействияСБотамиTelegram.EnumValue.Вебхук" id="5f69494f-b2ca-4028-a1c6-1e62ced692e4"/>
+			<Metadata name="Enum.УБТ_ВариантыВзаимодействияСБотамиTelegram.EnumValue.РегламентноеЗадание" id="e5f88f14-187e-4020-832a-5a655510b3f1"/>
+		</Metadata>
+		<Metadata name="Enum.УБТ_ВидыЭлектронныхСообщений" id="6f233e29-3923-4300-96e2-8ab48a702289" configVersion="6395e443c744cf6edf90e7b70678540a98bc1b62">
+			<Metadata name="Enum.УБТ_ВидыЭлектронныхСообщений.EnumValue.ЭлектронноеПисьмо" id="6acb2bfc-6176-4ab2-b8d0-300588b336a9"/>
+			<Metadata name="Enum.УБТ_ВидыЭлектронныхСообщений.EnumValue.Telegram" id="aee9fdbd-a445-4998-a8a0-974640fcbf6f"/>
+		</Metadata>
+		<Metadata name="Enum.УБТ_ТипыСценариевБотовTelegram" id="c75c3a18-dfe9-4e87-bb0d-670eda9bac82" configVersion="171bfdf9cdffcf89bde8552a831fbb697a890dfa">
+			<Metadata name="Enum.УБТ_ТипыСценариевБотовTelegram.EnumValue.ПроизвольныйСценарий" id="4660c5f9-b160-4cb8-9533-ea6a66928a1f"/>
+			<Metadata name="Enum.УБТ_ТипыСценариевБотовTelegram.EnumValue.ОтправкаОтчета" id="957a7afa-c85c-45ab-af6f-41dd1edd5e12"/>
+			<Metadata name="Enum.УБТ_ТипыСценариевБотовTelegram.EnumValue.Общение" id="ba17f013-365a-46fa-93aa-0fcf520017c8"/>
+		</Metadata>
+		<Metadata name="Enum.УБТ_ТипыЧатовTelegram" id="1d791b73-f808-43c0-94d4-976330fec415" configVersion="bda9564996a31b0bae896feb66bc266615755862">
+			<Metadata name="Enum.УБТ_ТипыЧатовTelegram.EnumValue.Приватный" id="35bdc062-c3fe-450e-98df-1c4452062524"/>
+			<Metadata name="Enum.УБТ_ТипыЧатовTelegram.EnumValue.Группа" id="56e7c214-8bbd-4879-b370-c36e3a5b7efb"/>
+			<Metadata name="Enum.УБТ_ТипыЧатовTelegram.EnumValue.Супергруппа" id="608ca76b-2bc5-414d-8621-fea3aa29a61e"/>
+			<Metadata name="Enum.УБТ_ТипыЧатовTelegram.EnumValue.Канал" id="f6d4f9f0-7749-4976-846d-41c8304e0caa"/>
+		</Metadata>
+		<Metadata name="Enum.УБТ_ТипыЧатовTelegram.ManagerModule" id="1d791b73-f808-43c0-94d4-976330fec415.0" configVersion="0ea3057dea96dbf2b4d88f623c477a92e7582761"/>
+		<Metadata name="Enum.УБТ_ФорматыФайлов" id="a17b0000-0000-4000-8000-000000000086" configVersion="7d4562968f3079633de5da40ad19bd2d8057f61e">
+			<Metadata name="Enum.УБТ_ФорматыФайлов.EnumValue.PDF" id="c8d20000-0000-4000-8000-000000000320"/>
+			<Metadata name="Enum.УБТ_ФорматыФайлов.EnumValue.XLSX" id="c8d20000-0000-4000-8000-000000000321"/>
+			<Metadata name="Enum.УБТ_ФорматыФайлов.EnumValue.XLS" id="c8d20000-0000-4000-8000-000000000322"/>
+			<Metadata name="Enum.УБТ_ФорматыФайлов.EnumValue.DOCX" id="c8d20000-0000-4000-8000-000000000323"/>
+			<Metadata name="Enum.УБТ_ФорматыФайлов.EnumValue.HTML" id="c8d20000-0000-4000-8000-000000000324"/>
+			<Metadata name="Enum.УБТ_ФорматыФайлов.EnumValue.MXL" id="c8d20000-0000-4000-8000-000000000325"/>
+			<Metadata name="Enum.УБТ_ФорматыФайлов.EnumValue.ODS" id="c8d20000-0000-4000-8000-000000000326"/>
+			<Metadata name="Enum.УБТ_ФорматыФайлов.EnumValue.TXT" id="c8d20000-0000-4000-8000-000000000327"/>
+		</Metadata>
+		<Metadata name="HTTPService.УБТ_TelegramWebhook" id="a8767886-f258-428e-a4e9-6c926b2a5c65" configVersion="a941ebd9f442594955855d6e12ccfa2a4ccd302d">
+			<Metadata name="HTTPService.УБТ_TelegramWebhook.URLTemplate.Webhook" id="5f91345c-779a-4f01-ab30-b9960fbb81d2"/>
+			<Metadata name="HTTPService.УБТ_TelegramWebhook.URLTemplate.Webhook.Method.POST" id="80a89eeb-1367-4426-97bc-bb12d2d174b5"/>
+		</Metadata>
+		<Metadata name="HTTPService.УБТ_TelegramWebhook.Module" id="a8767886-f258-428e-a4e9-6c926b2a5c65.0" configVersion="9d7c94b5fdaeb9dc305c8db2a774bd527e1c1a42"/>
+		<Metadata name="InformationRegister.УБТ_АвторизованныеСценарииЧатовTelegram" id="01b5b73a-0fc8-4b6c-beee-cd866b36a935" configVersion="c980d0406142423798892773c00aea08ff9d34f4">
+			<Metadata name="InformationRegister.УБТ_АвторизованныеСценарииЧатовTelegram.Dimension.Сценарий" id="4e8b2de9-cb8a-4993-8ea8-c8d582ece1bc"/>
+			<Metadata name="InformationRegister.УБТ_АвторизованныеСценарииЧатовTelegram.Dimension.Чат" id="ae53a3c4-a770-4d5b-b079-9bf22528dcf1"/>
+			<Metadata name="InformationRegister.УБТ_АвторизованныеСценарииЧатовTelegram.Dimension.Бот" id="f4149dfe-9df6-4145-955d-7126970103ef"/>
+		</Metadata>
+		<Metadata name="InformationRegister.УБТ_АвторизованныеСценарииЧатовTelegram.ManagerModule" id="01b5b73a-0fc8-4b6c-beee-cd866b36a935.2" configVersion="d07825bb8ee7738f38167147a2f65dc76a2b3d4e"/>
+		<Metadata name="InformationRegister.УБТ_АвторизованныеСценарииЧатовTelegram.RecordSetModule" id="01b5b73a-0fc8-4b6c-beee-cd866b36a935.1" configVersion="d07825bb8ee7738f38167147a2f65dc76a2b3d4e"/>
+		<Metadata name="InformationRegister.УБТ_ЗащищенныеДанныеБотов" id="a17b0000-0000-4000-8000-00000000002f" configVersion="e71a363d58c18732cf927afa0266e1003a5a8cf0">
+			<Metadata name="InformationRegister.УБТ_ЗащищенныеДанныеБотов.Dimension.Бот" id="a17b0000-0000-4000-8000-00000000003e"/>
+			<Metadata name="InformationRegister.УБТ_ЗащищенныеДанныеБотов.Resource.Данные" id="a17b0000-0000-4000-8000-00000000003f"/>
+			<Metadata name="InformationRegister.УБТ_ЗащищенныеДанныеБотов.Resource.ВерсияФормата" id="a17b0000-0000-4000-8000-000000000040"/>
+			<Metadata name="InformationRegister.УБТ_ЗащищенныеДанныеБотов.Resource.ДатаИзменения" id="a17b0000-0000-4000-8000-000000000041"/>
+		</Metadata>
+		<Metadata name="InformationRegister.УБТ_КомандыБотовTelegram" id="e55f15f5-6841-4125-a008-6837d7a2ad4d" configVersion="42092e54422ef916cd511e1b8c529e6f372a91d4">
+			<Metadata name="InformationRegister.УБТ_КомандыБотовTelegram.Resource.Описание" id="033eb575-277c-4abf-98c8-27c9aa660f12"/>
+			<Metadata name="InformationRegister.УБТ_КомандыБотовTelegram.Dimension.Чат" id="172be065-9137-461e-bb86-ab036ab0e61c"/>
+			<Metadata name="InformationRegister.УБТ_КомандыБотовTelegram.Dimension.Команда" id="5c6154ac-5281-49ac-b84a-73e9d43ea9c0"/>
+			<Metadata name="InformationRegister.УБТ_КомандыБотовTelegram.Resource.Сценарий" id="b7d97aba-e250-46bd-88e9-b16fb41edce7"/>
+			<Metadata name="InformationRegister.УБТ_КомандыБотовTelegram.Dimension.Бот" id="d8030689-85fa-483c-a100-9d66908204ab"/>
+		</Metadata>
+		<Metadata name="InformationRegister.УБТ_КомандыБотовTelegram.ManagerModule" id="e55f15f5-6841-4125-a008-6837d7a2ad4d.2" configVersion="d07825bb8ee7738f38167147a2f65dc76a2b3d4e"/>
+		<Metadata name="InformationRegister.УБТ_КомандыБотовTelegram.RecordSetModule" id="e55f15f5-6841-4125-a008-6837d7a2ad4d.1" configVersion="d07825bb8ee7738f38167147a2f65dc76a2b3d4e"/>
+		<Metadata name="InformationRegister.УБТ_Настройки" id="a17b0000-0000-4000-8000-000000000059" configVersion="0ab79bcb988b3b775dc730cbe1a9b2599fbf8e92">
+			<Metadata name="InformationRegister.УБТ_Настройки.Dimension.КлючНастройки" id="a17b0000-0000-4000-8000-000000000068"/>
+			<Metadata name="InformationRegister.УБТ_Настройки.Resource.Значение" id="a17b0000-0000-4000-8000-000000000069"/>
+			<Metadata name="InformationRegister.УБТ_Настройки.Resource.ДатаИзменения" id="a17b0000-0000-4000-8000-00000000006a"/>
+		</Metadata>
+		<Metadata name="InformationRegister.УБТ_ОбработанныеСообщенияБотовTelegram" id="5b04f7bb-a97c-4632-9a2d-e6be68e22420" configVersion="c6b7326b9b5b0425379eae7537c435001fbbb0dc">
+			<Metadata name="InformationRegister.УБТ_ОбработанныеСообщенияБотовTelegram.Dimension.Чат" id="17fba186-4821-49cc-8a2a-6d961b142865"/>
+			<Metadata name="InformationRegister.УБТ_ОбработанныеСообщенияБотовTelegram.Dimension.ИдентификаторСообщения" id="2d67f81a-7a80-472c-bcb1-dc1f9d5c12c8"/>
+			<Metadata name="InformationRegister.УБТ_ОбработанныеСообщенияБотовTelegram.Dimension.Бот" id="a2af6aeb-8a75-453b-8548-288e7ba79f6e"/>
+			<Metadata name="InformationRegister.УБТ_ОбработанныеСообщенияБотовTelegram.Resource.Дата" id="d5bf7882-412f-4fa8-8652-a7db50c02a69"/>
+			<Metadata name="InformationRegister.УБТ_ОбработанныеСообщенияБотовTelegram.Resource.ТекстСообщения" id="e42523b4-a5a0-4c70-acf2-9a93c2ce2d69"/>
+		</Metadata>
+		<Metadata name="InformationRegister.УБТ_ОдноразовыеПаролиАвторизацииЧатовTelegram" id="02ef9650-12b7-4109-9b94-fd04899d79fc" configVersion="d5ad0c4ce3f94b520f1905befeb0d76c4bec98be">
+			<Metadata name="InformationRegister.УБТ_ОдноразовыеПаролиАвторизацииЧатовTelegram.Resource.Пароль" id="2e7ecbb7-2e4a-46d3-b65f-bba2544522cf"/>
+			<Metadata name="InformationRegister.УБТ_ОдноразовыеПаролиАвторизацииЧатовTelegram.Resource.ДействителенДо" id="2f1ccdae-3a1a-47aa-9ac3-ee9c7ae27793"/>
+			<Metadata name="InformationRegister.УБТ_ОдноразовыеПаролиАвторизацииЧатовTelegram.Dimension.Сценарий" id="f7e6949b-7fe9-4d07-9d55-f0045ab6a43c"/>
+		</Metadata>
+		<Metadata name="InformationRegister.УБТ_ОдноразовыеПаролиАвторизацииЧатовTelegram.Form.ОдноразовыйПароль" id="4eb25304-c5c9-4d91-9523-4ed0c12cb23b" configVersion="77166ee33aaa8ba49081ee13d5d7c53c6d801ae0"/>
+		<Metadata name="InformationRegister.УБТ_ОдноразовыеПаролиАвторизацииЧатовTelegram.Form.ОдноразовыйПароль.Form" id="4eb25304-c5c9-4d91-9523-4ed0c12cb23b.0" configVersion="d082f282a8945d22a89d12696440a3bd0ffb54d5"/>
+		<Metadata name="InformationRegister.УБТ_ОдноразовыеПаролиАвторизацииЧатовTelegram.ManagerModule" id="02ef9650-12b7-4109-9b94-fd04899d79fc.2" configVersion="f2721b700f5b3a06c64844bdec966ddac5d86de0"/>
+		<Metadata name="InformationRegister.УБТ_ОдноразовыеПаролиАвторизацииЧатовTelegram.RecordSetModule" id="02ef9650-12b7-4109-9b94-fd04899d79fc.1" configVersion="d07825bb8ee7738f38167147a2f65dc76a2b3d4e"/>
+		<Metadata name="Language.English" id="54216fd5-666b-47be-a106-75b0a54d0adc" configVersion="1d57e3dd815e697f6db3432aa8b6896251fe100d"/>
+		<Metadata name="Language.Русский" id="fb149282-a93c-42fd-8cd1-3ab6fdfcaf8f" configVersion="8f6d42316ea32701f8ce2cf7bc215c4bed210eff"/>
+		<Metadata name="Role.ПолныеПрава" id="a6aae237-ac1e-49d4-9ca0-b8d64f9adc01" configVersion="64b932047b2335260e8b74170315964db9f83b80"/>
+		<Metadata name="Role.ПолныеПрава.Rights" id="a6aae237-ac1e-49d4-9ca0-b8d64f9adc01.0" configVersion="6401e3ead00c6f2303aed9a0505f88bbc78bdc4c"/>
+		<Metadata name="Role.УБТ_АдминистраторБотовTelegram" id="26e7442e-afe0-4ce6-8c52-da6b34a0f0b2" configVersion="76aeac5330294f753e9925463b9b9da0e5e36085"/>
+		<Metadata name="Role.УБТ_АдминистраторБотовTelegram.Rights" id="26e7442e-afe0-4ce6-8c52-da6b34a0f0b2.0" configVersion="25c90f564313d9d89ea0588ccd277c74050ee88a"/>
+		<Metadata name="Role.УБТ_АдминистраторКонсоли" id="a17b0000-0000-4000-8000-0000000000c2" configVersion="92aeb97444d29cc6ebfab70212eb896ce555b728"/>
+		<Metadata name="Role.УБТ_АдминистраторКонсоли.Rights" id="a17b0000-0000-4000-8000-0000000000c2.0" configVersion="e458b3d46ab5fc19f8047a94c5c718b7e893dffe"/>
+		<Metadata name="Subsystem.УБТ_Telegram" id="860c1a6c-1d6b-4190-acf5-bddf09d4c716" configVersion="c9a4c36324c0b197f0a47d32f4208a826b770c83"/>
+		<Metadata name="Subsystem.УБТ_Telegram.Subsystem.УБТ_УправлениеБотамиTelegram" id="e73d61e4-c55d-4c15-8598-622c2d76aad1" configVersion="b6a90de495b181acaec77408f3d77bede83529ed"/>
+		<Metadata name="Subsystem.УБТ_Telegram.Subsystem.УБТ_УправлениеБотамиTelegram.CommandInterface" id="e73d61e4-c55d-4c15-8598-622c2d76aad1.1" configVersion="164d8d1bfc7569dfb58813e4d418ac91571f6127"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

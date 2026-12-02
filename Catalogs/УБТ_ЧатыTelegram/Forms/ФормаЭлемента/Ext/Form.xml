@@ -1,0 +1,295 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.6">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnWriteAtServer">ПриЗаписиНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Владелец" id="4">
+			<DataPath>Объект.Owner</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Telegram bot</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>az</v8:lang>
+					<v8:content>Telegram bot</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Бот Telegram</v8:content>
+				</v8:item>
+			</Title>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВладелецКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ТипЧата" id="57">
+			<DataPath>Объект.ТипЧата</DataPath>
+			<ContextMenu name="ТипЧатаКонтекстноеМеню" id="58"/>
+			<ExtendedTooltip name="ТипЧатаРасширеннаяПодсказка" id="59"/>
+		</InputField>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Chat ID</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>az</v8:lang>
+					<v8:content>Söhbətin identifikatoru</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Идентификатор чата</v8:content>
+				</v8:item>
+			</Title>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<Pages name="Страницы" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>az</v8:lang>
+					<v8:content>Sahifələr</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Pages</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="14"/>
+			<ChildItems>
+				<Page name="СтраницаКонтактнаяИнформация" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>az</v8:lang>
+							<v8:content>Əlaqə məlumatları</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Contact information</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Контактная информация</v8:content>
+						</v8:item>
+					</Title>
+					<Picture>
+						<xr:Ref>CommonPicture.УБТ_КонтактнаяИнформация</xr:Ref>
+						<xr:LoadTransparent>false</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="СтраницаКонтактнаяИнформацияРасширеннаяПодсказка" id="16"/>
+					<ChildItems>
+						<InputField name="Наименование" id="54">
+							<DataPath>Объект.Description</DataPath>
+							<ContextMenu name="НаименованиеКонтекстноеМеню" id="55"/>
+							<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="56"/>
+						</InputField>
+						<InputField name="ИмяКонтакта" id="7">
+							<DataPath>Объект.ИмяКонтакта</DataPath>
+							<ContextMenu name="ИмяКонтактаКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ИмяКонтактаРасширеннаяПодсказка" id="9"/>
+						</InputField>
+						<InputField name="НомерТелефона" id="10">
+							<DataPath>Объект.НомерТелефона</DataPath>
+							<ContextMenu name="НомерТелефонаКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="НомерТелефонаРасширеннаяПодсказка" id="12"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаПерсональныеКоманды" id="17">
+					<Title>
+						<v8:item>
+							<v8:lang>az</v8:lang>
+							<v8:content>Şəxsi komandalar</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Private commands</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Персональные команды</v8:content>
+						</v8:item>
+					</Title>
+					<Picture>
+						<xr:Ref>CommonPicture.УБТ_Команды</xr:Ref>
+						<xr:LoadTransparent>false</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="СтраницаПерсональныеКомандыРасширеннаяПодсказка" id="18"/>
+					<ChildItems>
+						<Table name="КомандыБотов" id="19">
+							<Representation>List</Representation>
+							<DataPath>КомандыБотов</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>az</v8:lang>
+									<v8:content>Söhbət üçün fərdi komanda toplusu təyin edə bilərsiniz. Bu halda, istifadəçi yalnız ona birbaşa təyin edilmiş komandaları görəcək.</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>You can set a set of personal commands for the chat. In this case, the user will see only the commands that have been assigned specifically to them.</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вы можете установить набор персональных команд для чата. В таком случае пользователь увидит только те команды, которые были назначены непосредственно для него.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="КомандыБотовКонтекстноеМеню" id="21"/>
+							<AutoCommandBar name="КомандыБотовКоманднаяПанель" id="20">
+								<ChildItems>
+									<Button name="КомандыБотовУстановитьКоманды" id="52">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.УстановитьКоманды</CommandName>
+										<ExtendedTooltip name="КомандыБотовУстановитьКомандыРасширеннаяПодсказка" id="53"/>
+									</Button>
+									<Button name="КомандыБотовУдалитьКоманды" id="50">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.УдалитьКоманды</CommandName>
+										<ExtendedTooltip name="КомандыБотовУдалитьКомандыРасширеннаяПодсказка" id="51"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="КомандыБотовРасширеннаяПодсказка" id="22"/>
+							<SearchStringAddition name="КомандыБотовСтрокаПоиска" id="23">
+								<AdditionSource>
+									<Item>КомандыБотов</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="КомандыБотовСтрокаПоискаКонтекстноеМеню" id="24"/>
+								<ExtendedTooltip name="КомандыБотовСтрокаПоискаРасширеннаяПодсказка" id="25"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="КомандыБотовСостояниеПросмотра" id="29">
+								<AdditionSource>
+									<Item>КомандыБотов</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="КомандыБотовСостояниеПросмотраКонтекстноеМеню" id="30"/>
+								<ExtendedTooltip name="КомандыБотовСостояниеПросмотраРасширеннаяПодсказка" id="31"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="КомандыБотовУправлениеПоиском" id="26">
+								<AdditionSource>
+									<Item>КомандыБотов</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="КомандыБотовУправлениеПоискомКонтекстноеМеню" id="27"/>
+								<ExtendedTooltip name="КомандыБотовУправлениеПоискомРасширеннаяПодсказка" id="28"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="OnChange">КомандыБотовПриИзменении</Event>
+							</Events>
+							<ChildItems>
+								<InputField name="КомандыБотовКоманда" id="35">
+									<DataPath>КомандыБотов.Команда</DataPath>
+									<Width>16</Width>
+									<ContextMenu name="КомандыБотовКомандаКонтекстноеМеню" id="36"/>
+									<ExtendedTooltip name="КомандыБотовКомандаРасширеннаяПодсказка" id="37"/>
+								</InputField>
+								<InputField name="КомандыБотовОписание" id="44">
+									<DataPath>КомандыБотов.Описание</DataPath>
+									<Width>16</Width>
+									<ContextMenu name="КомандыБотовОписаниеКонтекстноеМеню" id="45"/>
+									<ExtendedTooltip name="КомандыБотовОписаниеРасширеннаяПодсказка" id="46"/>
+								</InputField>
+								<InputField name="КомандыБотовСценарий" id="41">
+									<DataPath>КомандыБотов.Сценарий</DataPath>
+									<Width>16</Width>
+									<ContextMenu name="КомандыБотовСценарийКонтекстноеМеню" id="42"/>
+									<ExtendedTooltip name="КомандыБотовСценарийРасширеннаяПодсказка" id="43"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.УБТ_ЧатыTelegram</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="КомандыБотов" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Bot commands</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>az</v8:lang>
+					<v8:content>Bot komandaları</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команды ботов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordSet.УБТ_КомандыБотовTelegram</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="УдалитьКоманды" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>az</v8:lang>
+					<v8:content>Komandaları silmək</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Delete commands</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить команды</v8:content>
+				</v8:item>
+			</Title>
+			<Picture>
+				<xr:Ref>CommonPicture.УБТ_УдалитьКоманды</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>УдалитьКоманды</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="УстановитьКоманды" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>az</v8:lang>
+					<v8:content>Komandalarını quraşdırmaq</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Set commands</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить команды</v8:content>
+				</v8:item>
+			</Title>
+			<Picture>
+				<xr:Ref>CommonPicture.УБТ_УстановитьКоманды</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>УстановитьКоманды</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+	</Commands>
+</Form>

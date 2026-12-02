@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>BSL-editor</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8">  
+  <link href="./decorations.css" rel="stylesheet">
+  <link href="./tree/tree.css" rel="stylesheet">
+  <style>
+    html,
+    body {
+      height: 100%;
+      margin: 0px;
+    }
+    #container {
+      height: 100%;
+    }
+    /* Исправление вёрстки выпадающего списка подсказок Monaco в IE11 */
+    .monaco-editor .suggest-widget .monaco-list .monaco-list-row .contents {
+      display: flex !important;
+      width: 100% !important;
+      overflow: hidden !important;
+    }
+    .monaco-editor .suggest-widget .monaco-list .monaco-list-row .contents > .main {
+      display: flex !important;
+      flex: 1 1 auto !important;
+      min-width: 160px !important;
+      overflow: visible !important;
+    }
+    .monaco-editor .suggest-widget .monaco-list .monaco-list-row .monaco-icon-label {
+      display: inline-block !important;
+      width: auto !important;
+      min-width: 140px !important;
+      color: #1e1e1e !important;
+    }
+    .monaco-editor .suggest-widget .monaco-list .monaco-list-row .monaco-icon-label-container {
+      overflow: visible !important;
+      width: auto !important;
+    }
+    .monaco-editor .suggest-widget .monaco-list .monaco-list-row .details-label {
+      flex: 0 1 auto !important;
+      margin-left: 12px !important;
+    }
+  </style>
+  <script type="text/javascript">
+    if (!Object.entries) {
+      Object.entries = function (obj) {
+        var ownProps = Object.keys(obj), i = ownProps.length, resArray = new Array(i);
+        while (i--) resArray[i] = [ownProps[i], obj[ownProps[i]]];
+        return resArray;
+      };
+    }
+    if (!Object.values) {
+      Object.values = function (obj) {
+        var ownProps = Object.keys(obj), i = ownProps.length, resArray = new Array(i);
+        while (i--) resArray[i] = obj[ownProps[i]];
+        return resArray;
+      };
+    }
+    if (!Array.prototype.includes) {
+      Array.prototype.includes = function (searchElement, fromIndex) {
+        return this.indexOf(searchElement, fromIndex) !== -1;
+      };
+    }
+    if (!String.prototype.includes) {
+      String.prototype.includes = function (search, start) {
+        if (typeof start !== 'number') start = 0;
+        if (start + search.length > this.length) return false;
+        return this.indexOf(search, start) !== -1;
+      };
+    }
+    if (!String.prototype.startsWith) {
+      String.prototype.startsWith = function (searchString, position) {
+        position = position || 0;
+        return this.substr(position, searchString.length) === searchString;
+      };
+    }
+    if (!String.prototype.endsWith) {
+      String.prototype.endsWith = function (searchString, length) {
+        if (length === undefined || length > this.length) length = this.length;
+        return this.substring(length - searchString.length, length) === searchString;
+      };
+    }
+    if (!String.prototype.repeat) {
+      String.prototype.repeat = function (count) {
+        var res = '', str = String(this);
+        for (var i = 0; i < count; i++) res += str;
+        return res;
+      };
+    }
+    if (!window.crypto) {
+      window.crypto = window.msCrypto || {
+        getRandomValues: function (arr) {
+          for (var i = 0; i < arr.length; i++) {
+            arr[i] = Math.floor(Math.random() * 256);
+          }
+          return arr;
+        }
+      };
+    }
+  </script>
+
+</head>
+
+<body>
+
+  <div id="container"></div>
+  <div id="display">
+    <div id="display-header">
+      <div id="display-title"></div>
+      <div id="display-close"></div>
+    </div>
+    <div id="variables-display">
+      <div id="variables-tree"></div>
+    </div>    
+  </div>
+  <button id="event-button"></button>
+
+  <script>
+    function getCode() {
+      return '';
+    }
+  </script>
+  <script>
+  window.__ubtDiag = {
+    docMode: document.documentMode || 'unknown',
+    userAgent: navigator.userAgent,
+    errors: [],
+    loadedModules: []
+  };
+
+  window.onerror = function(msg, url, line, col) {
+    window.__ubtDiag.errors.push('JS: ' + msg + ' | ' + url + ':' + line + ':' + col);
+    return false;
+  };
+</script>
+<script src="./vs/loader.js"></script>
+<script>
+  if (typeof require !== 'undefined') {
+    require.onError = function(err) {
+      window.__ubtDiag.errors.push('AMD [' + err.requireType + ']: ' + (err.requireModules || []).join(', ') + ' | ' + err.message);
+    };
+  }
+</script>
+  <script src="./parsers.js"></script>
+  <script src="./finder.js"></script>
+  <script src="./bsl_helper.js"></script>
+  <script src="./init.js"></script>
+  <script src="./tree/tree.js"></script>
+
+  <input type="hidden" id="ubt_bridge_cmd" value="" />
+  <input type="hidden" id="ubt_bridge_res" value="" />
+  <button type="button" id="ubt_bridge_exec" style="display:none;"></button>
+  <script type="text/javascript">
+    (function () {
+      var cmdEl = document.getElementById('ubt_bridge_cmd');
+      var resEl = document.getElementById('ubt_bridge_res');
+      var execBtn = document.getElementById('ubt_bridge_exec');
+
+      if (execBtn) {
+        execBtn.onclick = function () {
+          resEl.value = '';
+          try {
+            var raw = cmdEl.value;
+            if (!raw) return;
+            var payload = JSON.parse(raw);
+            var fnName = payload.fn;
+            var args = payload.args || [];
+
+            if (fnName === '__isReady') {
+              resEl.value = JSON.stringify({ ok: true, value: (typeof window.init === 'function') });
+              return;
+            }
+            if (fnName === '__getQueryMode') {
+              resEl.value = JSON.stringify({ ok: true, value: !!window.queryMode });
+              return;
+            }
+            if (typeof window[fnName] === 'function') {
+              var result = window[fnName].apply(window, args);
+              resEl.value = JSON.stringify({ ok: true, value: result === undefined ? null : result });
+            } else {
+              resEl.value = JSON.stringify({ ok: false, error: 'Method not found: ' + fnName });
+            }
+          } catch (e) {
+            resEl.value = JSON.stringify({ ok: false, error: String(e && e.message ? e.message : e) });
+          }
+        };
+      }
+    })();
+  </script>
+
+
+</body>
+
+</html>
